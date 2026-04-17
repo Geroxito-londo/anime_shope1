@@ -1,0 +1,9 @@
+export const API_BASE_URL = 'https://api.jikan.moe/v4'
+export const ANIME_ENDPOINT = '/anime'
+export const GENRES_ENDPOINT = '/genres/anime'
+export const REQUEST_TIMEOUT = 8000
+export const DEFAULT_PAGE_SIZE = 12
+export const QUERY_STALE_TIME = 1000 * 60 * 2
+export const QUERY_GC_TIME = 1000 * 60 * 10
+export const QUERY_RETRY = 1
+export const FAVORITES_STORAGE_KEY = 'aniscope:favorites'
